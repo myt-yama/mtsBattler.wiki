@@ -1,6 +1,4 @@
-# Information
-
-## Directory Tree
+# Directory Tree
 ```
 mtsBattler
 ├── README.md
@@ -24,5 +22,5 @@ mtsBattler
     └── provision_init.sh
 ```
 
-## For Developpers
-- 環境構築
+# For Developpers
+- 開発環境の構築は[こちら](https://github.com/yamauchi-takeshi/mtsBattler/wiki/Development)
