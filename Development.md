@@ -4,7 +4,7 @@ Windows で Hyper-v を有効にしない場合は vagrant 上に Docker を入�
 
 1. vagrant をインストール。
 
-2. 任意のディレクトリに vagrant/Vagrantfile を持ってくる。
+2. 任意のディレクトリに vagrant/ 配下のファイルを持ってくる。
 
 3. 2.のディレクトリに移動し`vagrant up`を実行する。
    -> Docker と Docker-Compose が入ったVM（Centos 8）が立てられる。
