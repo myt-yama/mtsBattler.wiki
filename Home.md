@@ -8,16 +8,19 @@ mtsBattler
 ├── docker/
 │   ├── docker-compose.yml
 │   ├── bottle/
-│       └── Dockerfile
+│   │   └── Dockerfile
 │   └── nginx/
 │       └── Dockerfile
 ├── src/
 │   ├── app.py              // ルーティング
 │   ├── bottle.py           // フレームワーク本体
 │   ├── uwsgi.ini
+│   ├── controllers/        // コントローラー郡
+│   ├── models/             // モデル郡
 │   ├── static/             // 静的なファイル郡
 │   │   ├── css/
 │   │   └── js/
+│   ├── test/               // テストコード郡
 │   ├── utils/              // 共通処理
 │   └── views/              // テンプレート郡
 └── vagrant/
